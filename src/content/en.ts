@@ -803,6 +803,7 @@ export const ui = {
   close: 'Close',
   aiPlaceholder: 'Ask a question, or say “I want to partner”',
   aiInput: 'Type your question',
+  aiPrivacy: 'Please don’t share personal details in the chat. To leave your contact info, say “I want to partner” and fill in the message card.',
   send: 'Send',
   aiFab: 'Ask our AI',
   aiNudge: 'Questions? Ask me about our businesses, IP, or who to talk to about a partnership.',

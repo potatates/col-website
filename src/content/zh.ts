@@ -876,6 +876,7 @@ export const ui = {
   close: '关闭',
   aiPlaceholder: '输入问题，或说“我想合作”',
   aiInput: '输入问题',
+  aiPrivacy: '请勿在对话中输入个人信息。留联系方式，请说“我想合作”并填写留言卡。',
   send: '发送',
   aiFab: '问问 AI 助手',
   aiNudge: '有问题？问我就行：找业务、看IP、联系合作负责人都可以。',
