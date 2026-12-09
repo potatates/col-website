@@ -55,7 +55,10 @@ const words = ui.footerWords;
 
     <div class="legal">
       <div class="licenses">
-        {contact.icp.map((t) => <span>{t}</span>)}
+        {/* ICP 备案号按工信部要求链接到备案查询网站，新窗口打开 */}
+        {contact.icp.map((t) => t.includes('ICP备')
+          ? <a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener">{t}</a>
+          : <span>{t}</span>)}
         <a href="https://cdn.static.17k.com/material_picture/2025/1756720858269.png" target="_blank" rel="noopener" class="link-u">{ui.licenses}</a>
       </div>
       {legal.length > 0 && <div class="links">
